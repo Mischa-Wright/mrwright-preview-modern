@@ -1,0 +1,31 @@
+# Mischa Wright Insurance Agency (Mr Wright Insures / Trusted LTC)
+
+> Independent, education-first Long-Term Care Insurance agency led by Mischa Wright, CLTC (RamseyTrusted Long-Term Care Pro). Nevada-based and licensed in all 50 states. Also advises on Medicare guidance, life insurance, annuities, and disability insurance.
+
+## Core Facts
+- **Agency:** Mischa Wright Insurance Agency (brands: Mr Wright Insures, Trusted LTC)
+- **Principal Advisor:** Mischa Wright, CLTC (Certification in Long-Term Care)
+- **Program:** RamseyTrusted Long-Term Care Pro (https://ramseytrustedltc.com)
+- **Location & Licensing:** Nevada-based; licensed in all 50 states
+- **Advisory Philosophy:** "We serve, not sell." Independent multi-carrier comparisons, plain-English guidance, no sales pressure.
+- **Email:** Mischa@MrWrightInsures.com
+- **Booking:** https://calendly.com/insuredwright/web-ltc-introductory-call (LTC Intro) | https://calendly.com/insuredwright/free15minute (15-min General)
+
+## Pages
+- Home: ./index.html
+- Long-Term Care Insurance (with interactive LTC Planning Snapshot): ./ltc.html
+- Other Coverage (Medicare, Life, Annuities, Disability): ./coverage.html
+- About Mischa Wright, CLTC: ./about.html
+- How It Works (4-Step Process): ./process.html
+- Long-Term Care Planning FAQ: ./faq.html
+- Book a Consultation: ./book.html
+- Client Portal (Coming Soon Placeholder): ./portal.html
+- Privacy Policy: ./privacy.html
+- Legal & Insurance Disclosures: ./disclosures.html
+
+## Public Data Cited
+- **Care Cost Benchmarks:** Genworth & CareScout 2024 Cost of Care Survey (released March 2025) national annual medians: Adult Day Health Care $26,000/yr; Assisted Living $70,800/yr; Homemaker Services $75,504/yr; Home Health Aide $77,792/yr; Nursing Home Semi-Private $111,325/yr; Nursing Home Private $127,750/yr.
+- **Care Need Likelihood:** U.S. Department of Health and Human Services (HHS) estimates roughly 70% of Americans turning 65 will need some form of long-term care during their lives.
+
+## Disclosures
+Insurance products are subject to underwriting. Product availability, benefits, riders, guarantees, and premiums vary by carrier, state, age, health, and policy type. Guarantees are backed by the claims-paying ability of the issuing insurer. Mischa Wright Insurance Agency does not provide tax or legal advice.
